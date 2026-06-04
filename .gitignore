@@ -1,0 +1,9 @@
+sample_data/
+*.bin
+*.csv
+*.zip
+*.pkl
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
